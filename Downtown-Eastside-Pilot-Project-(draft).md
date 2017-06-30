@@ -1,13 +1,15 @@
 what it is
 
-- a version of the app to send alerts and record an overdose
+- a version of the Brave app to alert a closed community of participants in the event of an overdose
+- each alert records time and location of each overdose
+- each alert is sent to ALL pilot participants
 - ability to log location of used needles
 
 why
 
 - receive help for an overdose victim if you don't know what to do or need (more) Narcan
-- record overdoses so that data can be monitored in real-time, overdose clusters can be dealt with in real-time, with the goal of preventing at-home overdoses (by alerting the wider community that a fatal dose is on the street).
-- record location of needles by wider community so the use of needles throughout the area can be monitored, and resources dispatched accordingly; and so they can be cleaned up.
+- record overdoses so that data can be monitored in real-time, overdose clusters can be dealt with in real-time, with the goal of preventing at-home fatal overdoses (by alerting the wider community that a fatal dose is on the street), and total number of overdoses.
+- record location of needles by wider community so the use of needles throughout the area can be monitored.
 
 how you can get involved
 
