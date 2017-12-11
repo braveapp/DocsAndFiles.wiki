@@ -1,12 +1,14 @@
-## Why are we doing this Pilot?
+## What's going on?
 
-PHS and Brave have been working together since March 2017 to build an alert platform that will get resources to an overdose victim as quickly as possible. (Narcan, Oxygen, someone with more experience etc.) 
+Brave have been working with multiple groups in Vancouver's Downtown Eastside (PHS, VANDU, OPS, MP Neighbours, VCH) since March 2017 to shape the design of a digital platform to help the community respond to overdoses. 
 
-In addition to sourcing help from people that are nearby, the app is recording the location of each overdose in real-time. This could enable us to spot clusters as they happen and alert the community of the location and timing of tainted product that has been sold. 
+We are building an app to help bring resources to an overdose victim as quickly as possible. (Narcan, Oxygen, someone with more experience etc.) 
 
-Additionally, PHS team members could use the app to ask for help from each other in a variety of circumstances, such as during the night-shift when some residences may be understaffed, but facing a crisis, while others have a person "to spare" but no idea that help is needed just around the corner. 
+In addition to sourcing help from people that are nearby, the app is recording the location of each overdose in real-time. This could enable us to spot spikes and clusters as they happen and alert the community of the location and timing. (Allowing us to infer tainted product or at least give frontline workers time to prepare in other ways for a similar spike at their location.) 
 
-The pilot is an opportunity for PHS to see if the app could 1) increase the speed and efficiency of overdose response, 2) record overdoses in sufficient quantity as to enable cluster-spotting, and 3) help PHS team members help each other. 
+Additionally, team members could use the app to ask for help from each other - or from people outside their organisation - in a variety of circumstances.  
+
+If you're joining one of our pilots, this is an opportunity to see if the app could 1) increase the speed and efficiency of overdose response, 2) record overdoses in sufficient quantity as to enable cluster-spotting, 3) help team members help each other, and 4) see if people from different organisations can coordinate overdose response using this tool. 
 
 It's an opportunity for Brave to see how people actually use the app in real-life, and gather insight and feedback from its most important stakeholders: you, the user.
 
