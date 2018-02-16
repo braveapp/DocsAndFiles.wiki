@@ -8,7 +8,7 @@ We are here to help each other - Brave is a way for you to help members of commu
 
 We believe that the stigma around drug use and addiction are what is enabling this crisis to continue unchecked. We are joining forces with drug user advocacy groups and frontline workers, learning from their experience and creating digital tools that mimic what has worked on the ground to keep people safe when they use drugs, offer them community and support, and end the stigma by all joining in this together. 
 
-> Fuck the war on drugs, it's time for a #DrugRevolution.   
+> "Fuck the war on drugs, it's time for a #DrugRevolution." Gordon Casey, 2018.   
 
 ## Overdose Alerts
 
